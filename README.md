@@ -1,5 +1,5 @@
 ### Hi, I'm Hoang Nguyen Trong Nhan 👋
-**Final-year Electronics & Telecommunications Engineering student** at *University of Technical Education – The University of Da Nang* (`Da Nang, Vietnam`).  
+**Final-year Electronics & Telecommunications Engineering student** at *University of Technology and Education – The University of Da Nang* (`Da Nang, Vietnam`).  
 Targeting **Embedded Firmware Intern**, **IoT Engineer Fresher**, and **Telecommunications Engineer Fresher** roles.
 
 ---
