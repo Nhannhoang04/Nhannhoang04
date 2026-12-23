@@ -26,6 +26,6 @@ We built an ESP32-C3 controller that checks RFID cards, tracks available spaces 
 | Firmware | C/C++, ESP32-S3, ESP32-C3, finite-state machines |
 | Interfaces | UART, SPI, I2C, PWM |
 | Wireless and testing | SX1262 LoRa, GNSS, RSSI and SNR measurements, INA226 power monitoring |
-| Hardware and tools | Two-layer PCB layout, Altium Designer, EasyEDA, PlatformIO, Git |
+| Hardware and tools | Two-layer PCB layout, EasyEDA, PlatformIO, Git |
 
 **Contact** — [hntnhan3004@gmail.com](mailto:hntnhan3004@gmail.com)
